@@ -1,0 +1,19 @@
+﻿<Page x:Class="WpfApp15.TextBlockPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="TextBlockPage">
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+        <TextBlock Text="TextBlock Page" FontSize="24" FontWeight="Bold" Margin="10"/>
+        <TextBlock Text="המשימה: צרו פרויקט וצרו בו 4 דפים שונים
+                   
+                     IMAGES, LISTVIEW, CALANDER, TEXTBLOCK
+                   
+                   בדומה לסרטון - צרו קישורים שונים בין הדפים וכן כפתורים של קדימה ואחורה להצגת הדפים שנצפו כבר
+                   
+                   זהו דף עם טקסט רגיל. ניתן להוסיף כאן כל תוכן שרוצים
+                   
+                   העבודה של עדי לוי מכיתה יא'7 2025"
+                   
+                   TextWrapping="Wrap" Width="300" FontSize="16" Margin="10"/>
+    </StackPanel>
+</Page>

@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Photos\אנקנטו דיסני.png" />
+    <None Remove="Photos\מואנה דיסני.png" />
+    <None Remove="Photos\סינדרלה דיסני.png" />
+    <None Remove="Photos\פלונטר דיסני.png" />
+    <None Remove="Photos\שלגיה דיסני.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Photos\אנקנטו דיסני.png" />
+    <Resource Include="Photos\מואנה דיסני.png" />
+    <Resource Include="Photos\סינדרלה דיסני.png" />
+    <Resource Include="Photos\פלונטר דיסני.png" />
+    <Resource Include="Photos\שלגיה דיסני.png" />
+  </ItemGroup>
+
+</Project>

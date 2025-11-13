@@ -1,0 +1,13 @@
+﻿<Page x:Class="WpfApp15.ImagesPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="ImagesPage" >
+    <WrapPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+        <TextBlock Text="Images Page" Foreground="DarkRed" FontSize="40" FontWeight="Bold" Margin="10"/>
+        <Image Source="/Photos/אנקנטו דיסני.png" Width="200" Height="150" Margin="10"/>
+        <Image Source="/Photos/מואנה דיסני.png" Width="200" Height="150" Margin="10"/>
+        <Image Source="/Photos/סינדרלה דיסני.png" Width="200" Height="150" Margin="10"/>
+        <Image Source="/Photos/פלונטר דיסני.png" Width="200" Height="150" Margin="10"/>
+        <Image Source="/Photos/שלגיה דיסני.png" Width="200" Height="150" Margin="10"/>
+    </WrapPanel>
+</Page>
